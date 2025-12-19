@@ -1,6 +1,0 @@
-@Etteremize_HostAddress = http://localhost:5213
-
-GET {{Etteremize_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
